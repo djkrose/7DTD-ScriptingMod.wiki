@@ -4,34 +4,34 @@ Version 1.0 of djkrose's Scripting Mod introduces a full event system with some 
 
 Click on any of the events for details:
 
-- [animalDamaged](#animalDamaged)
-- [animalDied](#animalDied)
-- [chatMessage](#chatMessage)
-- [chunkLoaded](#chunkLoaded)
-- [chunkMapCalculated](#chunkMapCalculated)
-- [chunkUnloaded](#chunkUnloaded)
-- [eacPlayerAuthenticated](#eacPlayerAuthenticated)
-- [eacPlayerKicked](#eacPlayerKicked)
-- [entityLoaded](#entityLoaded)
-- [entityUnloaded](#entityUnloaded)
-- [gameAwake](#gameAwake)
-- [gameShutdown](#gameShutdown)
-- [gameStartDone](#gameStartDone)
-- [gameStatsChanged](#gameStatsChanged)
-- [logMessageReceived](#logMessageReceived)
-- [playerDamaged](#playerDamaged)
-- [playerDied](#playerDied)
-- [playerDisconnected](#playerDisconnected)
-- [playerEnteredChunk](#playerEnteredChunk)
-- [playerExpGained](#playerExpGained)
-- [playerLevelUp](#playerLevelUp)
-- [playerLogin](#playerLogin)
-- [playerSaveData](#playerSaveData)
-- [playerSpawnedInWorld](#playerSpawnedInWorld)
-- [playerSpawning](#playerSpawning)
-- [serverRegistered](#serverRegistered)
-- [zombieDamaged](#zombieDamaged)
-- [zombieDied](#zombieDied)
+- [animalDamaged](#animaldamaged)
+- [animalDied](#animaldied)
+- [chatMessage](#chatmessage)
+- [chunkLoaded](#chunkloaded)
+- [chunkMapCalculated](#chunkmapcalculated)
+- [chunkUnloaded](#chunkunloaded)
+- [eacPlayerAuthenticated](#eacplayerauthenticated)
+- [eacPlayerKicked](#eacplayerkicked)
+- [entityLoaded](#entityloaded)
+- [entityUnloaded](#entityunloaded)
+- [gameAwake](#gameawake)
+- [gameShutdown](#gameshutdown)
+- [gameStartDone](#gamestartdone)
+- [gameStatsChanged](#gamestatschanged)
+- [logMessageReceived](#logmessagereceived)
+- [playerDamaged](#playerdamaged)
+- [playerDied](#playerdied)
+- [playerDisconnected](#playerdisconnected)
+- [playerEnteredChunk](#playerenteredchunk)
+- [playerExpGained](#playerexpgained)
+- [playerLevelUp](#playerlevelup)
+- [playerLogin](#playerlogin)
+- [playerSaveData](#playersavedata)
+- [playerSpawnedInWorld](#playerspawnedinworld)
+- [playerSpawning](#playerspawning)
+- [serverRegistered](#serverregistered)
+- [zombieDamaged](#zombiedamaged)
+- [zombieDied](#zombiedied)
  
 ## Logging
 
@@ -72,7 +72,7 @@ Here are some example event log entries:
 2017-12-12T18:20:57 24.023 INF [SCRIPTING MOD] [EVENT] [<b>playerExpGained</b>] {"expGained":2509,"expToNextLevel":1440,"levelUp":false,"clientInfo":"playerName":"djkrose","steamId":"76561198028632449","ownerSteamId":"76561198028632449","entityId":2912955,"ip":"127.0.0.1","ping":0}}
 </pre>
 
-Each event contains the tag `[EVENT]`, followed by the event name in brackets, followed by event data in a single-line JSON string. See [Events Details](#Events-Details) for possible JSON values.
+Each event contains the tag `[EVENT]`, followed by the event name in brackets, followed by event data in a single-line JSON string. See [Events Details](#events-details) for possible JSON values.
 
 This can be easily parsed by third-party managers to perform custom operation, either on the server or outside (like posting data to a website or updating a database).
 
@@ -95,12 +95,12 @@ JSON pretty printer: http://jsonprettyprint.com/json-pretty-printer.php
 ### animalDamaged
 Called when an animal suffered damage from anyone or anything.
 
-Same event data as [playerDamaged](#playerDamaged), but `entitySteamId`is always null obviously.
+Same event data as [playerDamaged](#playerdamaged), but `entitySteamId`is always null obviously.
 
 ### animalDied
 Called when an animal was killed or died by itself.
 
-Same event data as [playerDamaged](#playerDamaged), but `entitySteamId` is always null obviously.
+Same event data as [playerDamaged](#playerdamaged), but `entitySteamId` is always null obviously.
 
 ### chatMessage
 Called when an in-game chat message was sent. Can be from a player, from a telnet console, or from the server directly.
@@ -159,12 +159,12 @@ Called when a chunk is loaded into the game engine because a player needs it. **
 ### chunkMapCalculated
 Called when the map for the chunk was calculated by generating a pixel color for each of the 16x16 blocks. **Called frequently - use with care!**
 
-Same event data as [chunkLoaded](#chunkLoaded).
+Same event data as [chunkLoaded](#chunkloaded).
 
 ### chunkUnloaded
 Called when a chunk is unloaded from the game engine because it is not used by any player anymore. **Called frequently - use with care!**
 
-Same event data as [chunkLoaded](#chunkLoaded).
+Same event data as [chunkLoaded](#chunkloaded).
 
 ### eacPlayerAuthenticated
 Called when a player successfully passed the EAC check on an EAC-enabled server.
@@ -299,7 +299,7 @@ Called when a player suffered damage from anyone or anything.
 ### playerDied
 Called when a player was killed or died by himself.
 
-Same event data as [playerDamaged](#playerDamaged), but `fatal` is always true.
+Same event data as [playerDamaged](#playerdamaged), but `fatal` is always true.
 
 ### playerDisconnected
 Called when a player has disconnected from the game and all associated game data is about to be unloaded.
@@ -441,7 +441,7 @@ Called when the player was made visible and the loading screen disappeared. This
 ```
 
 ### playerSpawning
-Called when the player was authenticated and his entity was created ([entityLoaded](#entityLoaded) event) but before the player becomes visible and the loading screen disappears. During spawning all required chunks and entites are loaded.
+Called when the player was authenticated and his entity was created ([entityLoaded](#entityloaded) event) but before the player becomes visible and the loading screen disappears. During spawning all required chunks and entites are loaded.
 
 Because the player is now authenticated you can trust the clientInfo from now on. The event data also contains data about the player's visual appearence (player profile).
 
@@ -547,9 +547,9 @@ Here we get all the game settings including the discovered external IP address o
 ### zombieDamaged
 Called when a zombie suffered damage from anyone or anything.
 
-Same event data as [playerDamaged](#playerDamaged), but `entitySteamId` is always null obviously.
+Same event data as [playerDamaged](#playerdamaged), but `entitySteamId` is always null obviously.
 
 ### zombieDied
 Called when a zombie was killed or died by itself.
 
-Same event data as [playerDamaged](#playerDamaged), but `entitySteamId` is always null obviously.
+Same event data as [playerDamaged](#playerdamaged), but `entitySteamId` is always null obviously.
