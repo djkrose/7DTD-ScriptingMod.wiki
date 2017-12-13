@@ -7,7 +7,7 @@ Version 1.0 of djkrose's Scripting Mod introduces a full event system with some 
   - **[Event Logging](Event-Logging)**<br>
     How to log events to the console for use with external game managers.
 
-  - **[Event Scripting](Event-Scripting)**<br>
+  - **[Event Scripts](Event-Scripts)**<br>
     How attach JavaScript or Lua scripts to an event.
 
   - **[Event List](Event-List)**<br>
