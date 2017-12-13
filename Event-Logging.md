@@ -35,6 +35,6 @@ Here are some example event log entries:
 2017-12-12T18:20:57 24.023 INF [SCRIPTING MOD] [EVENT] [<b>playerExpGained</b>] {"expGained":2509,"expToNextLevel":1440,"levelUp":false,"clientInfo":"playerName":"djkrose","steamId":"76561198028632449","ownerSteamId":"76561198028632449","entityId":2912955,"ip":"127.0.0.1","ping":0}}
 </pre>
 
-Each event contains the tag `[EVENT]`, followed by the event name in brackets, followed by event data in a single-line JSON string. See [Events Details](#events-details) for possible JSON values.
+Each event contains the tag `[EVENT]`, followed by the event name in brackets, followed by event data in a single-line JSON string. See [Event Lis](Event-List) for possible JSON values.
 
 This can be easily parsed by third-party managers to perform custom operation, either on the server or outside (like posting data to a website or updating a database).
