@@ -1,5 +1,3 @@
-# Event System
-
 Version 1.0 of djkrose's Scripting Mod introduces a full event system with some unique events that you don't find in the vanilla game or any other mod. Additional event data offers detailed information about an event cause, for example what weapon type was used. All events work well with JavaScript, Lua script, or third-party game managers like [Botman](http://www.botman.nz/) and [RAT](http://www.jffgaming.com/resources/7d2d-rat-a-7-days-to-die-server-manager-experimental.4/).
 
 ## Events Overview
