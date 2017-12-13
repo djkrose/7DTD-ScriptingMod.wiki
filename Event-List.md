@@ -37,7 +37,7 @@ The following list shows all events and an example of event data in JSON format.
 
 - Event data values can be null if they have no value or don't apply for this event.
 - JSON properties can be in a different order than listed here. Don't rely on the order!
-- JSON data is always one line and without comments. It is just shown here formatted and with comments.
+- JSON data is always one line and without comments.
 
 <!--
 JSON pretty printer: http://jsonprettyprint.com/json-pretty-printer.php
@@ -56,7 +56,7 @@ Same event data as [playerDamaged](#playerdamaged), but `entitySteamId` is alway
 ### chatMessage
 Called when an in-game chat message was sent. Can be from a player, from a telnet console, or from the server directly.
 
-Note: Other mods can block or modify chat messages, for example to apply colors or filter out chat commands. Scripting Mod receives only the filtered chat message in the mod queue.
+**Note:** Other mods can block or modify chat messages, for example to apply colors or filter out chat commands. Scripting Mod receives only the filtered chat message in the mod queue.
 
 Standard player chat example:
 
