@@ -6,5 +6,5 @@ Version 1.0 of djkrose's Scripting Mod introduces a full event system with some 
  - **[Event Scripting](Event-Scripting)**<br>
    How attach JavaScript or Lua scripts to an event.
 
- - **[Event List](/Event-List)**<br>
+ - **[Event List](Event-List)**<br>
    Full list of available events with example of events data in JSON format.
