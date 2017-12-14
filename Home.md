@@ -1,3 +1,7 @@
+_Documentation is just starting to grow and is still incomplete. If you need additional information, you can ask in [Discord](https://discord.gg/y26jNDz), ask in the [forums](https://7daystodie.com/forums/showthread.php?69772-djkrose-s-Scripting-Mod), study the [source code](https://github.com/djkrose/7DTD-ScriptingMod), or [decompile](https://github.com/0xd4d/dnSpy) the game's managed assemblies like Assembly-CSharp.dll._
+
+***
+
 ## Documentation
 
 ### Event System
