@@ -62,7 +62,7 @@ Standard player chat example:
 
 ```js
 {
-  "messageType": "Chat",
+  "messageType": "Chat", // possible values: PlainTextLocal, EntityWasKilled, JoinedGame, LeftGame, ChangedTeam, Chat
   "from": "djkrose",
   "message": "Hello World!",
   "clientInfo": {
@@ -80,9 +80,9 @@ Exampe for chat message when player died:
 
 ```js
 {
-  "messageType": "EntityWasKilled",
+  "messageType": "EntityWasKilled",  // possible values: PlainTextLocal, EntityWasKilled, JoinedGame, LeftGame, ChangedTeam, Chat
   "from": "djkrose",
-  "message": "",
+  "message": "",                     // Always empty for messageType "EntityWasKilled" because the client uses it's own translation
   "clientInfo": {
     "playerName": "djkrose",
     "steamId": "76561198028632449",
