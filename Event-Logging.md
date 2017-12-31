@@ -38,3 +38,16 @@ Here are some example event log entries:
 Each event contains the tag `[EVENT]`, followed by the event name in brackets, followed by event data in a single-line JSON string. See [Event List](Event-List) for possible JSON values.
 
 This can be easily parsed by third-party managers to perform custom operation, either on the server or outside (like posting data to a website or updating a database).
+
+Here is a C# example of how you could parse an event log line:
+```cs
+var log = "2017-12-16T03:40:58 18.898 INF [SCRIPTING MOD] [EVENT] [gameStatsChanged] {someData:1;someOtherData:2}";
+var match = Regex.Match(log, @"^(.+?) (.+?) INF \[SCRIPTING MOD\] \[EVENT\] \[(.+?)\] ({.*})");
+if (match.Success)
+{
+    string eventType = match.Groups[3].Value;
+    string eventJson = match.Groups[4].Value;
+    
+    // Do stuff with the event
+}
+```
